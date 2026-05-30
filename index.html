@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StrikeGear ⚡ - Home</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Promo Banner -->
+    <div class="promo-banner">
+        🔥 FREE SHIPPING on orders over $50 — Use code: <span class="promo-code">STRIKE20</span> 🔥
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="index.html">StrikeGear ⚡</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="cart.html" class="cart-link">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero reveal">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Gear Up. Train Hard. Win.</h1>
+                <a href="shop.html" class="btn-primary">Shop Now</a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features reveal">
+            <div class="container">
+                <h2 class="section-title">Why Choose StrikeGear</h2>
+                <div class="features-grid">
+                    <div class="feature-card card">
+                        <i class="fas fa-truck"></i>
+                        <h3>Free Shipping</h3>
+                        <p>On all orders over $50</p>
+                    </div>
+                    <div class="feature-card card">
+                        <i class="fas fa-gem"></i>
+                        <h3>Top Quality</h3>
+                        <p>Premium materials only</p>
+                    </div>
+                    <div class="feature-card card">
+                        <i class="fas fa-undo-alt"></i>
+                        <h3>Easy Returns</h3>
+                        <p>30-day guarantee</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Sellers Section -->
+        <section class="best-sellers reveal">
+            <div class="container">
+                <h2 class="section-title">Best Sellers</h2>
+                <div class="products-grid">
+                    <!-- Product Card 1 - Elite Performance Jersey -->
+                    <div class="product-card">
+                        <div class="product-badge sale">SALE</div>
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop" alt="Elite Performance Jersey">
+                        </div>
+                        <div class="product-info">
+                            <h3>Elite Performance Jersey</h3>
+                            <p class="price">$59.99</p>
+                            <button class="btn-primary add-to-cart" data-name="Elite Performance Jersey" data-price="59.99" data-img="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=300&fit=crop">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 2 - Pro Training Hoodie -->
+                    <div class="product-card">
+                        <div class="product-badge new">NEW</div>
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=400&h=300&fit=crop" alt="Pro Training Hoodie">
+                        </div>
+                        <div class="product-info">
+                            <h3>Pro Training Hoodie</h3>
+                            <p class="price">$89.99</p>
+                            <button class="btn-primary add-to-cart" data-name="Pro Training Hoodie" data-price="89.99" data-img="https://images.unsplash.com/photo-1509942774463-acf339cf87d5?w=400&h=300&fit=crop">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 3 - Speed Dry Shorts -->
+                    <div class="product-card">
+                        <div class="product-badge sale">SALE</div>
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1565084888279-aca607ecce0c?w=400&h=300&fit=crop" alt="Speed Dry Shorts">
+                        </div>
+                        <div class="product-info">
+                            <h3>Speed Dry Shorts</h3>
+                            <p class="price">$34.99</p>
+                            <button class="btn-primary add-to-cart" data-name="Speed Dry Shorts" data-price="34.99" data-img="https://images.unsplash.com/photo-1565084888279-aca607ecce0c?w=400&h=300&fit=crop">Add to Cart</button>
+                        </div>
+                    </div>
+
+                    <!-- Product Card 4 - Apex Running Shoes -->
+                    <div class="product-card">
+                        <div class="product-badge bestseller">BESTSELLER</div>
+                        <div class="product-img-wrap">
+                            <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop" alt="Apex Running Shoes">
+                        </div>
+                        <div class="product-info">
+                            <h3>Apex Running Shoes</h3>
+                            <p class="price">$119.99</p>
+                            <button class="btn-primary add-to-cart" data-name="Apex Running Shoes" data-price="119.99" data-img="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=300&fit=crop">Add to Cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials reveal">
+            <div class="container">
+                <h2 class="section-title">What Athletes Say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Best gear I've ever trained in. The quality is unmatched and the fit is perfect!"</p>
+                        <h4>Marcus Thompson</h4>
+                        <span class="testimonial-role">Marathon Runner</span>
+                    </div>
+                    <div class="testimonial-card card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"StrikeGear changed my workout game. Comfortable, durable, and looks amazing."</p>
+                        <h4>Sarah Chen</h4>
+                        <span class="testimonial-role">CrossFit Coach</span>
+                    </div>
+                    <div class="testimonial-card card">
+                        <div class="stars">★★★★☆</div>
+                        <p class="testimonial-text">"Super fast shipping and great customer service. My new go-to sportswear brand!"</p>
+                        <h4>David Rodriguez</h4>
+                        <span class="testimonial-role">Triathlete</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter reveal">
+            <div class="container">
+                <div class="newsletter-card">
+                    <h3>Join the Strike Crew</h3>
+                    <p>Get exclusive offers, early access to drops, and training tips straight to your inbox.</p>
+                    <form id="newsletterForm" class="newsletter-form">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-section">
+                <h3>StrikeGear ⚡</h3>
+                <p>Train like a beast. Look like a legend.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="shop.html">Shop</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://x.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 StrikeGear. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
